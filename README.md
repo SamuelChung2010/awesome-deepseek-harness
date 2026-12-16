@@ -417,7 +417,7 @@ Management panel: Settings → Plugins.
 - [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) - Groups skills into presets, controls their visibility to users and models, and tracks usage.
 - [dsh-rightbar-quicknav](https://github.com/zuoyunlai/dsh-rightbar-quicknav) - Adds a collapsible icon strip for switching between right sidebar panels.
 - [dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-palette) - Customizes light and dark DSH themes with preset and user-defined color palettes.
-- [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) - Adds a chat interface with handoff to agent mode and memory migration across platforms.
+- [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) - Adds a chat mode for querying local documents with source citations, migrating memories across platforms, and handing tasks off to agents.
 - [manyuemeiquqi/dsh-gta6](https://github.com/manyuemeiquqi/dsh-gta6) - Adds a Vice City theme with a wanted-level indicator for agent activity.
 - [Howell5/dsh-little-widgets](https://github.com/Howell5/dsh-little-widgets) - Turns the center pane into a draggable dashboard of live data cards backed by individual sessions.
 - [afspero/CanvasMind](https://github.com/afspero/CanvasMind) - Combines a project canvas, Excalidraw whiteboard and component editor with local JSON storage.
